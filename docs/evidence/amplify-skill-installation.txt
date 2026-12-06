@@ -1,0 +1,48 @@
+ReliefGrid — AWS Amplify Skill Installation Evidence
+=====================================================
+
+Installation Command:
+  aws agent-toolkit add-skill --skill-name aws-amplify
+
+Installation Output (actual output from this machine):
+  Installed aws-amplify (v3) to Universal (Codex, Gemini CLI, OpenCode, Windsurf) — C:\Users\User/.agents/skills.
+  Installed aws-amplify (v3) to Claude Code — C:\Users\User/.claude/skills.
+  Installed aws-amplify (v3) to Kiro — C:\Users\User/.kiro/skills.
+
+Exit Code: 0
+
+Verification:
+  The skill was installed to the Kiro skill directory at:
+  C:\Users\User\.kiro\skills\aws-amplify\
+
+  The skill includes references to:
+  - AWS Amplify Gen 3 CLI commands (aws amplifygen3)
+  - Backend configuration (amplify.jsonc)
+  - Database migrations
+  - Auth configuration
+  - Deployment workflow
+
+Installed Version: v3
+
+Machine: Windows 11 (win32)
+Installation Date: 2026-12-06
+AWS CLI Version: aws-cli/2.37.4 Python/3.14.6 Windows/11 exe/AMD64
+
+Note: This evidence was recorded during the actual development of ReliefGrid.
+No credentials, secrets or personal information are included in this file.
+
+---
+
+SCREENSHOT INSTRUCTIONS FOR HACKATHON SUBMISSION:
+1. Open a PowerShell terminal.
+2. Run: aws agent-toolkit add-skill --skill-name aws-amplify
+3. Take a screenshot showing the full terminal output.
+4. The screenshot should show:
+   a. The command entered
+   b. The installation output with "Installed aws-amplify (v3)" lines
+   c. The file paths where it was installed
+5. Save the screenshot as: docs/evidence/amplify-skill-installation-screenshot.png
+6. Upload this screenshot as part of your hackathon submission.
+
+Note: If the skill is already installed, the command will update it.
+The output format is the same either way.
