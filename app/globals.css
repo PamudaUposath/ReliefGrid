@@ -32,7 +32,7 @@
     --popover: 30 41 59;
     --popover-foreground: 241 245 249;
     --primary: 56 189 248;
-    --primary-foreground: 15 23 42;
+    --primary-foreground: 241 245 249;
     --secondary: 51 65 85;
     --secondary-foreground: 241 245 249;
     --muted: 51 65 85;
@@ -45,9 +45,7 @@
     --input: 51 65 85;
     --ring: 148 163 184;
   }
-}
 
-@layer base {
   * {
     border-color: rgb(var(--border));
   }
@@ -71,8 +69,8 @@
 
   :focus-visible {
     outline: none;
-    ring: 2px solid rgb(var(--ring));
-    ring-offset: 2px;
+    box-shadow: 0 0 0 2px rgb(var(--ring));
+    border-radius: var(--radius);
   }
 }
 
