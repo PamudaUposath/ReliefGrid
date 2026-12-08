@@ -34,7 +34,7 @@ export default function HomePage() {
           {/* Demo banner */}
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-4 py-1.5 text-sm text-amber-700 mb-8">
             <Star className="h-3.5 w-3.5" />
-            <span>AWS Amplify Hackathon 2026/27 — #social-good</span>
+            {/* <span>AWS Amplify Hackathon 2026/27 — #social-good</span> */}
           </div>
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 text-balance">
@@ -421,7 +421,7 @@ export default function HomePage() {
             Explore the live demo without an account, or register to start coordinating relief.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Button size="xl" className="bg-white text-primary hover:bg-white/90" asChild>
+            <Button size="xl" className="bg-white !text-black hover:bg-white/90" asChild>
               <Link href="/demo">
                 <Zap className="h-5 w-5" />
                 Explore Live Demo
@@ -452,7 +452,7 @@ export default function HomePage() {
                 Connecting community needs with available resources.
               </p>
               <p className="text-xs text-muted-foreground mt-2">
-                AWS Amplify Hackathon 2026/27 — #social-good
+                {/* AWS Amplify Hackathon 2026/27 — #social-good */}
               </p>
             </div>
 

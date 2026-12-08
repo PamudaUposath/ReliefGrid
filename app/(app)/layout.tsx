@@ -27,7 +27,11 @@ function useCurrentUser() {
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const { role, name } = useCurrentUser()
   const pathname = usePathname()
-  const isDemoMode = typeof window !== 'undefined' && localStorage.getItem('reliefgrid_demo_mode') === 'true'
+  const [isDemoMode, setIsDemoMode] = useState(false)
+
+  React.useEffect(() => {
+    setIsDemoMode(localStorage.getItem('reliefgrid_demo_mode') === 'true')
+  }, [])
 
   const pageTitle = getPageTitle(pathname)
 
